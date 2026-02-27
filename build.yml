@@ -1,0 +1,58 @@
+name: 🐛 Bug / False Positive
+description: Report incorrect flags or a bug
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: EclipseAC Version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: paper
+    attributes:
+      label: Paper Build
+      placeholder: "e.g. Paper 1.21.4 build 123"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Issue Type
+      options:
+        - False Positive (legit player flagged)
+        - False Negative (cheater not caught)
+        - Bug / Error
+        - Performance Issue
+    validations:
+      required: true
+
+  - type: input
+    id: check
+    attributes:
+      label: Check Name
+      placeholder: "e.g. Flight, Speed, KillAura"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened? What were you doing?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console Output / Logs
+      render: shell
+
+  - type: textarea
+    id: config
+    attributes:
+      label: Relevant Config Section
+      render: yaml

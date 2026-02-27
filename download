@@ -1,0 +1,17 @@
+target/
+*.iml
+.idea/
+.vscode/
+*.class
+plugins/EclipseAC/
+server.jar
+eula.txt
+server.properties
+ops.json
+whitelist.json
+banned-*.json
+logs/
+world*/
+crash-reports/
+.DS_Store
+Thumbs.db
